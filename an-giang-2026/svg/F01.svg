@@ -1,76 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Khung định hướng phát triển năng lực tự chủ trong môi trường số">
-<defs>
-  <linearGradient id="rim" x1="0%" y1="0%" x2="75%" y2="100%">
-    <stop offset="0" stop-color="#FFFBD0"/><stop offset=".12" stop-color="#FFE13B"/><stop offset=".26" stop-color="#FFB300"/><stop offset=".39" stop-color="#FFF184"/><stop offset=".52" stop-color="#FFDA19"/><stop offset=".68" stop-color="#F4A400"/><stop offset=".83" stop-color="#FFE65A"/><stop offset=".94" stop-color="#FFBF00"/><stop offset="1" stop-color="#FFF59E"/>
-  </linearGradient>
-  <linearGradient id="outer" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop stop-color="#FFDF26"/><stop offset=".35" stop-color="#ECA200"/><stop offset=".65" stop-color="#FFEA66"/><stop offset="1" stop-color="#BC7800"/>
-  </linearGradient>
-  <linearGradient id="inner" x1="0%" y1="100%" x2="100%" y2="0%">
-    <stop stop-color="#FFEB61"/><stop offset=".4" stop-color="#CA8500"/><stop offset=".65" stop-color="#FFF8B8"/><stop offset="1" stop-color="#F6B600"/>
-  </linearGradient>
-  <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop stop-color="#FFFFFF" stop-opacity=".2"/><stop offset=".17" stop-color="#FFFFFF" stop-opacity=".97"/><stop offset=".48" stop-color="#FFFFFF" stop-opacity=".7"/><stop offset=".85" stop-color="#FFFFFF" stop-opacity=".08"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".45"/>
-  </linearGradient>
-</defs>
 <rect width="720" height="360" fill="#FFFFFF"/>
-<g fill="none" stroke="#B88512" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M360 64 V76 H122 V88 M360 76 V88 M360 76 H598 V88" stroke-dasharray="3 3"/>
-  <path d="M122 171 V182 H598 V171 M360 171 V193"/>
+<g fill="none" stroke="#1F2DAB" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M360 64 V76 H121 V88 M360 76 V88 M360 76 H599 V88" stroke-dasharray="3 3"/>
+  <path d="M121 171 V182 H599 V171 M360 171 V193"/>
   <path d="M360 259 V278"/>
 </g>
-<g><rect x="160" y="6" width="400" height="58" rx="11" fill="url(#rim)" stroke="url(#outer)" stroke-width="1.05"/>
-<rect x="167" y="13" width="386" height="44" rx="5" fill="#FFFFFF" stroke="url(#inner)" stroke-width="1.05"/>
-<rect x="161.8" y="7.8" width="396.4" height="54.4" rx="9.2" fill="none" stroke="#FFF8B8" stroke-opacity=".8" stroke-width=".8"/>
-<path d="M164,17 Q164,9 172,9 H548 Q556,9 556,17" fill="none" stroke="url(#shine)" stroke-width="2.1" stroke-linecap="round"/>
-<path d="M171,61.2 H549" stroke="#FFF2A0" stroke-width="1.3" stroke-opacity=".9" stroke-linecap="round"/>
-</g>
+<rect x="160" y="6" width="400" height="58" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.45"/>
 <text x="360" y="29" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#191919">Môi trường công nghệ số</text>
 <text x="360" y="49" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16" font-weight="normal" fill="#191919">Chuyển đổi số, AI và mạng xã hội</text>
-<g><rect x="9" y="88" width="224" height="83" rx="11" fill="url(#rim)" stroke="url(#outer)" stroke-width="1.05"/>
-<rect x="15" y="94" width="212" height="71" rx="6" fill="#FFFFFF" stroke="url(#inner)" stroke-width="1.05"/>
-<rect x="10.8" y="89.8" width="220.4" height="79.4" rx="9.2" fill="none" stroke="#FFF8B8" stroke-opacity=".8" stroke-width=".8"/>
-<path d="M13,99 Q13,91 21,91 H221 Q229,91 229,99" fill="none" stroke="url(#shine)" stroke-width="2.1" stroke-linecap="round"/>
-<path d="M20,168.2 H222" stroke="#FFF2A0" stroke-width="1.3" stroke-opacity=".9" stroke-linecap="round"/>
-</g>
+<rect x="9" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.45"/>
 <text x="121" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.2" font-weight="normal" fill="#191919">Tiếp cận công nghệ</text>
-<text x="121" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#AA7700">≠</text>
+<text x="121" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#1F2DAB">≠</text>
 <text x="121" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.4" font-weight="bold" fill="#191919">Năng lực sử dụng</text>
-<g><rect x="248" y="88" width="224" height="83" rx="11" fill="url(#rim)" stroke="url(#outer)" stroke-width="1.05"/>
-<rect x="254" y="94" width="212" height="71" rx="6" fill="#FFFFFF" stroke="url(#inner)" stroke-width="1.05"/>
-<rect x="249.8" y="89.8" width="220.4" height="79.4" rx="9.2" fill="none" stroke="#FFF8B8" stroke-opacity=".8" stroke-width=".8"/>
-<path d="M252,99 Q252,91 260,91 H460 Q468,91 468,99" fill="none" stroke="url(#shine)" stroke-width="2.1" stroke-linecap="round"/>
-<path d="M259,168.2 H461" stroke="#FFF2A0" stroke-width="1.3" stroke-opacity=".9" stroke-linecap="round"/>
-</g>
+<rect x="248" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.45"/>
 <text x="360" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.2" font-weight="normal" fill="#191919">Hiệu suất được hỗ trợ</text>
-<text x="360" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#AA7700">≠</text>
+<text x="360" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#1F2DAB">≠</text>
 <text x="360" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.4" font-weight="bold" fill="#191919">Năng lực độc lập</text>
-<g><rect x="487" y="88" width="224" height="83" rx="11" fill="url(#rim)" stroke="url(#outer)" stroke-width="1.05"/>
-<rect x="493" y="94" width="212" height="71" rx="6" fill="#FFFFFF" stroke="url(#inner)" stroke-width="1.05"/>
-<rect x="488.8" y="89.8" width="220.4" height="79.4" rx="9.2" fill="none" stroke="#FFF8B8" stroke-opacity=".8" stroke-width=".8"/>
-<path d="M491,99 Q491,91 499,91 H699 Q707,91 707,99" fill="none" stroke="url(#shine)" stroke-width="2.1" stroke-linecap="round"/>
-<path d="M498,168.2 H700" stroke="#FFF2A0" stroke-width="1.3" stroke-opacity=".9" stroke-linecap="round"/>
-</g>
+<rect x="487" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.45"/>
 <text x="599" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.2" font-weight="normal" fill="#191919">Thời lượng sử dụng</text>
-<text x="599" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#AA7700">≠</text>
+<text x="599" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#1F2DAB">≠</text>
 <text x="599" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.4" font-weight="bold" fill="#191919">Chất lượng trải nghiệm</text>
-<g><rect x="160" y="193" width="400" height="66" rx="11" fill="url(#rim)" stroke="url(#outer)" stroke-width="1.05"/>
-<rect x="167" y="200" width="386" height="52" rx="5" fill="#FFFFFF" stroke="url(#inner)" stroke-width="1.05"/>
-<rect x="161.8" y="194.8" width="396.4" height="62.4" rx="9.2" fill="none" stroke="#FFF8B8" stroke-opacity=".8" stroke-width=".8"/>
-<path d="M164,204 Q164,196 172,196 H548 Q556,196 556,204" fill="none" stroke="url(#shine)" stroke-width="2.1" stroke-linecap="round"/>
-<path d="M171,256.2 H549" stroke="#FFF2A0" stroke-width="1.3" stroke-opacity=".9" stroke-linecap="round"/>
-</g>
+<rect x="160" y="193" width="400" height="66" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.45"/>
 <text x="360" y="213" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="20" font-weight="bold" fill="#191919">Năng lực tự chủ</text>
 <text x="360" y="231" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16" font-weight="normal" fill="#191919">Lựa chọn, kiểm tra và điều chỉnh</text>
 <text x="360" y="246" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16" font-weight="normal" fill="#191919">cách sử dụng công nghệ</text>
-<g><rect x="9" y="278" width="702" height="76" rx="11" fill="url(#rim)" stroke="url(#outer)" stroke-width="1.05"/>
-<rect x="16" y="285" width="688" height="62" rx="5" fill="#FFFFFF" stroke="url(#inner)" stroke-width="1.05"/>
-<rect x="10.8" y="279.8" width="698.4" height="72.4" rx="9.2" fill="none" stroke="#FFF8B8" stroke-opacity=".8" stroke-width=".8"/>
-<path d="M13,289 Q13,281 21,281 H699 Q707,281 707,289" fill="none" stroke="url(#shine)" stroke-width="2.1" stroke-linecap="round"/>
-<path d="M20,351.2 H700" stroke="#FFF2A0" stroke-width="1.3" stroke-opacity=".9" stroke-linecap="round"/>
-</g>
+<rect x="9" y="278" width="702" height="76" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.45"/>
 <text x="360" y="300" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#191919">Định hướng giáo dục</text>
-<path d="M243 307 V343 M477 307 V343" stroke="#D7B04C" stroke-width=".9"/>
+<path d="M243 307 V343 M477 307 V343" stroke="#1F2DAB" stroke-width=".9"/>
 <text x="126" y="322" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16" font-weight="normal" fill="#191919">Kiểm chứng và</text>
 <text x="126" y="339" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16" font-weight="normal" fill="#191919">tư duy độc lập</text>
 <text x="360" y="322" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16" font-weight="normal" fill="#191919">Tự điều chỉnh</text>
