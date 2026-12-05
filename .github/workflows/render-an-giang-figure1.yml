@@ -1,0 +1,39 @@
+name: Render An Giang F01
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'an-giang-2026/svg/F01.svg'
+      - 'an-giang-2026/render_figure1.py'
+      - '.github/workflows/render-an-giang-figure1.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fontconfig fonts-liberation2 libcairo2
+          echo 'ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true' | sudo debconf-set-selections
+          sudo apt-get install -y -qq ttf-mscorefonts-installer || true
+          fc-cache -f
+          fc-match 'Times New Roman'
+          python -m pip install pillow cairosvg
+      - name: Render SVG to TIFF
+        run: python an-giang-2026/render_figure1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: An-Giang-F01
+          path: |
+            an-giang-2026/tiff/F01.tiff
+            an-giang-2026/preview/F01.png
+            an-giang-2026/figure-manifest.csv
+          if-no-files-found: error
