@@ -12,8 +12,7 @@
     <path d="M121 167 V177 H360 M599 167 V177 H360 M360 167 V188" marker-end="url(#arrow)"/>
     <path d="M360 225 V239" marker-end="url(#arrow)"/>
     <path d="M360 282 V297" marker-end="url(#arrow)"/>
-    <path d="M659 263 H714 V118 H712" stroke-dasharray="4 3"/>
-    <path d="M714 118 H708" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+    <path d="M660 263 H717 V27 H711" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
   </g>
   <g fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545">
     <rect x="9" y="6" width="702" height="42" rx="5"/>
