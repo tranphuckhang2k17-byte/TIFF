@@ -9,7 +9,8 @@
     <path d="M360 48 V57 H121 V68" marker-end="url(#arrow)"/>
     <path d="M360 57 V68" marker-end="url(#arrow)"/>
     <path d="M360 57 H599 V68" marker-end="url(#arrow)"/>
-    <path d="M121 167 V177 H360 M599 167 V177 H360 M360 167 V188" marker-end="url(#arrow)"/>
+    <path d="M121 167 V177 H599 V167"/>
+    <path d="M360 167 V188" marker-end="url(#arrow)"/>
     <path d="M360 225 V239" marker-end="url(#arrow)"/>
     <path d="M360 282 V297" marker-end="url(#arrow)"/>
     <path d="M660 263 H717 V27 H711" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
