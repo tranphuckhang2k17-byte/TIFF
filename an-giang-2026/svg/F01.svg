@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Khung định hướng phát triển năng lực tự chủ trong môi trường số">
 <rect width="720" height="360" fill="#FFFFFF"/>
-<g fill="none" stroke="#1F2DAB" stroke-width="1.32" stroke-linecap="round" stroke-linejoin="round">
+<g fill="none" stroke="#1F2DAB" stroke-width="1.452" stroke-linecap="round" stroke-linejoin="round">
   <path d="M360 64 V76 H121 V88 M360 76 V88 M360 76 H599 V88" stroke-dasharray="3 3"/>
   <path d="M121 171 V182 H599 V171 M360 171 V193"/>
   <path d="M360 259 V278"/>
 </g>
-<rect x="160" y="6" width="400" height="58" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.595"/>
+<rect x="160" y="6" width="400" height="58" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
 <text x="360" y="29" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#191919">Môi trường công nghệ số</text>
 <text x="360" y="49" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Chuyển đổi số, AI và mạng xã hội</text>
-<rect x="9" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.595"/>
+<rect x="9" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
 <text x="121" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.58" font-weight="normal" fill="#191919">Tiếp cận công nghệ</text>
 <text x="121" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#1F2DAB">≠</text>
 <text x="121" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.76" font-weight="bold" fill="#191919">Năng lực sử dụng</text>
-<rect x="248" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.595"/>
+<rect x="248" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
 <text x="360" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.58" font-weight="normal" fill="#191919">Hiệu suất được hỗ trợ</text>
 <text x="360" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#1F2DAB">≠</text>
 <text x="360" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.76" font-weight="bold" fill="#191919">Năng lực độc lập</text>
-<rect x="487" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.595"/>
+<rect x="487" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
 <text x="599" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.58" font-weight="normal" fill="#191919">Thời lượng sử dụng</text>
 <text x="599" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#1F2DAB">≠</text>
 <text x="599" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.76" font-weight="bold" fill="#191919">Chất lượng trải nghiệm</text>
-<rect x="160" y="193" width="400" height="66" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.595"/>
+<rect x="160" y="193" width="400" height="66" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
 <text x="360" y="213" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#191919">Năng lực tự chủ</text>
 <text x="360" y="231" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Lựa chọn, kiểm tra và điều chỉnh</text>
 <text x="360" y="246" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">cách sử dụng công nghệ</text>
-<rect x="9" y="278" width="702" height="76" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.595"/>
+<rect x="9" y="278" width="702" height="76" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
 <text x="360" y="300" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.2" font-weight="bold" fill="#191919">Định hướng giáo dục</text>
-<path d="M243 307 V343 M477 307 V343" stroke="#1F2DAB" stroke-width="0.99"/>
+<path d="M243 307 V343 M477 307 V343" stroke="#1F2DAB" stroke-width="1.089"/>
 <text x="126" y="322" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Kiểm chứng và</text>
 <text x="126" y="339" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">tư duy độc lập</text>
 <text x="360" y="322" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Tự điều chỉnh</text>
