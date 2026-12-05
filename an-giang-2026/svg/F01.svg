@@ -25,24 +25,24 @@
     <rect x="9" y="297" width="702" height="57" rx="5"/>
   </g>
   <g text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" fill="#191919">
-    <text x="360" y="22" font-size="17" font-weight="bold">Chuyển đổi số, AI và mạng xã hội</text>
-    <text x="360" y="39" font-size="14.5">Tâm lý, nhận thức, hành vi, tư duy độc lập và sức khỏe tinh thần</text>
-    <g font-size="16" font-weight="bold">
+    <text x="360" y="22" font-size="14.45" font-weight="bold">Chuyển đổi số, AI và mạng xã hội</text>
+    <text x="360" y="39" font-size="12.325">Tâm lý, nhận thức, hành vi, tư duy độc lập và sức khỏe tinh thần</text>
+    <g font-size="13.6" font-weight="bold">
       <text x="121" y="87">Kiểm chứng và</text><text x="121" y="105">tư duy độc lập</text>
       <text x="360" y="87">Tự điều chỉnh và</text><text x="360" y="105">hành vi số</text>
       <text x="599" y="87">Điều chỉnh cảm xúc và</text><text x="599" y="105">sức khỏe tinh thần</text>
     </g>
     <g stroke="#1F2DAB" stroke-width="0.9"><path d="M24 112 H218 M263 112 H457 M502 112 H696"/></g>
-    <g font-size="14.5">
+    <g font-size="12.325">
       <text x="121" y="129">Tự phán đoán, kiểm chứng</text><text x="121" y="145">Giải thích, vận dụng</text><text x="121" y="160">không có AI</text>
       <text x="360" y="129">Lập mục tiêu, dừng lại</text><text x="360" y="145">Xác minh, bảo mật</text><text x="360" y="160">Ứng xử an toàn</text>
-      <text x="599" y="129">Nhận diện áp lực</text><text x="599" y="145">Điều chỉnh, theo dõi sinh hoạt</text><text x="599" y="160">Tìm hỗ trợ phù hợp</text>
+      <text x="599" y="129">Nhận diện áp lực</text><text x="599" y="145">Điều chỉnh cảm xúc</text><text x="599" y="160">Tìm hỗ trợ phù hợp</text>
     </g>
-    <text x="360" y="202" font-size="16" font-weight="bold">Phối hợp triển khai</text>
-    <text x="360" y="219" font-size="14.5">Nhà trường – Gia đình – Đoàn, Hội – Đơn vị chuyên môn</text>
-    <text x="360" y="254" font-size="16" font-weight="bold">Quy trình thực hiện tại An Giang</text>
-    <text x="360" y="273" font-size="14.5">Khảo sát nhu cầu → Thí điểm → Đánh giá → Điều chỉnh</text>
-    <text x="360" y="317" font-size="17" font-weight="bold">Phát triển năng lực tự chủ và bảo vệ sức khỏe tinh thần</text>
-    <text x="360" y="337" font-size="15">Sử dụng công nghệ an toàn, nhân văn và có trách nhiệm</text>
+    <text x="360" y="202" font-size="13.6" font-weight="bold">Phối hợp triển khai</text>
+    <text x="360" y="219" font-size="12.325">Nhà trường – Gia đình – Đoàn, Hội – Đơn vị chuyên môn</text>
+    <text x="360" y="254" font-size="13.6" font-weight="bold">Quy trình thực hiện tại An Giang</text>
+    <text x="360" y="273" font-size="12.325">Khảo sát nhu cầu → Thí điểm → Đánh giá → Điều chỉnh</text>
+    <text x="360" y="317" font-size="14.45" font-weight="bold">Phát triển năng lực tự chủ và bảo vệ sức khỏe tinh thần</text>
+    <text x="360" y="337" font-size="12.75">Sử dụng công nghệ an toàn, nhân văn và có trách nhiệm</text>
   </g>
 </svg>
