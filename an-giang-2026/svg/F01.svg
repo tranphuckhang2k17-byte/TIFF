@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Mô hình giáo dục năng lực tự chủ và bảo vệ sức khỏe tinh thần">
   <title>Mô hình giáo dục năng lực tự chủ và bảo vệ sức khỏe tinh thần</title>
-  <desc>Logic triển khai đề xuất, không biểu thị quan hệ nhân quả đã kiểm định.</desc>
+  <desc>Logic triển khai đề xuất, không biểu thị quan hệ nhân quả đã kiểm định. Đường nét đứt thể hiện phản hồi từ đánh giá để điều chỉnh nhu cầu và hoạt động.</desc>
   <rect width="720" height="360" fill="#FFFFFF"/>
   <defs>
     <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#1F2DAB"/></marker>
@@ -35,7 +35,7 @@
     <g font-size="14.5">
       <text x="121" y="129">Tự phán đoán, kiểm chứng</text><text x="121" y="145">Giải thích, vận dụng</text><text x="121" y="160">không có AI</text>
       <text x="360" y="129">Lập mục tiêu, dừng lại</text><text x="360" y="145">Xác minh, bảo mật</text><text x="360" y="160">Ứng xử an toàn</text>
-      <text x="599" y="129">Nhận diện áp lực</text><text x="599" y="145">Điều chỉnh cảm xúc</text><text x="599" y="160">Tìm hỗ trợ phù hợp</text>
+      <text x="599" y="129">Nhận diện áp lực</text><text x="599" y="145">Điều chỉnh, theo dõi sinh hoạt</text><text x="599" y="160">Tìm hỗ trợ phù hợp</text>
     </g>
     <text x="360" y="202" font-size="16" font-weight="bold">Phối hợp triển khai</text>
     <text x="360" y="219" font-size="14.5">Nhà trường – Gia đình – Đoàn, Hội – Đơn vị chuyên môn</text>
