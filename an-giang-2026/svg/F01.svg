@@ -1,36 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Khung định hướng phát triển năng lực tự chủ trong môi trường số">
-<rect width="720" height="360" fill="#FFFFFF"/>
-<g fill="none" stroke="#1F2DAB" stroke-width="1.452" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M360 64 V76 H121 V88 M360 76 V88 M360 76 H599 V88" stroke-dasharray="3 3"/>
-  <path d="M121 171 V182 H599 V171 M360 171 V193"/>
-  <path d="M360 259 V278"/>
-</g>
-<rect x="160" y="6" width="400" height="58" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
-<text x="360" y="29" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#191919">Môi trường công nghệ số</text>
-<text x="360" y="49" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Chuyển đổi số, AI và mạng xã hội</text>
-<rect x="9" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
-<text x="121" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.58" font-weight="normal" fill="#191919">Tiếp cận công nghệ</text>
-<text x="121" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#1F2DAB">≠</text>
-<text x="121" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.76" font-weight="bold" fill="#191919">Năng lực sử dụng</text>
-<rect x="248" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
-<text x="360" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.58" font-weight="normal" fill="#191919">Hiệu suất được hỗ trợ</text>
-<text x="360" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#1F2DAB">≠</text>
-<text x="360" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.76" font-weight="bold" fill="#191919">Năng lực độc lập</text>
-<rect x="487" y="88" width="224" height="83" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
-<text x="599" y="111" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.58" font-weight="normal" fill="#191919">Thời lượng sử dụng</text>
-<text x="599" y="132" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#1F2DAB">≠</text>
-<text x="599" y="155" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.76" font-weight="bold" fill="#191919">Chất lượng trải nghiệm</text>
-<rect x="160" y="193" width="400" height="66" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
-<text x="360" y="213" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="18" font-weight="bold" fill="#191919">Năng lực tự chủ</text>
-<text x="360" y="231" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Lựa chọn, kiểm tra và điều chỉnh</text>
-<text x="360" y="246" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">cách sử dụng công nghệ</text>
-<rect x="9" y="278" width="702" height="76" rx="5" fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545"/>
-<text x="360" y="300" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="16.2" font-weight="bold" fill="#191919">Định hướng giáo dục</text>
-<path d="M243 307 V343 M477 307 V343" stroke="#1F2DAB" stroke-width="1.089"/>
-<text x="126" y="322" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Kiểm chứng và</text>
-<text x="126" y="339" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">tư duy độc lập</text>
-<text x="360" y="322" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Tự điều chỉnh</text>
-<text x="360" y="339" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">hành vi</text>
-<text x="594" y="322" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">Điều chỉnh cảm xúc</text>
-<text x="594" y="339" text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" font-size="14.4" font-weight="normal" fill="#191919">và tìm kiếm hỗ trợ</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Mô hình giáo dục năng lực tự chủ và bảo vệ sức khỏe tinh thần">
+  <title>Mô hình giáo dục năng lực tự chủ và bảo vệ sức khỏe tinh thần</title>
+  <desc>Logic triển khai đề xuất, không biểu thị quan hệ nhân quả đã kiểm định.</desc>
+  <rect width="720" height="360" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L6 3 L0 6 Z" fill="#1F2DAB"/></marker>
+  </defs>
+  <g fill="none" stroke="#1F2DAB" stroke-width="1.452" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 48 V57 H121 V68" marker-end="url(#arrow)"/>
+    <path d="M360 57 V68" marker-end="url(#arrow)"/>
+    <path d="M360 57 H599 V68" marker-end="url(#arrow)"/>
+    <path d="M121 167 V177 H360 M599 167 V177 H360 M360 167 V188" marker-end="url(#arrow)"/>
+    <path d="M360 225 V239" marker-end="url(#arrow)"/>
+    <path d="M360 282 V297" marker-end="url(#arrow)"/>
+    <path d="M659 263 H714 V118 H712" stroke-dasharray="4 3"/>
+    <path d="M714 118 H708" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#1F2DAB" stroke-width="1.7545">
+    <rect x="9" y="6" width="702" height="42" rx="5"/>
+    <rect x="9" y="68" width="224" height="99" rx="5"/>
+    <rect x="248" y="68" width="224" height="99" rx="5"/>
+    <rect x="487" y="68" width="224" height="99" rx="5"/>
+    <rect x="60" y="188" width="600" height="37" rx="5"/>
+    <rect x="60" y="239" width="600" height="43" rx="5"/>
+    <rect x="9" y="297" width="702" height="57" rx="5"/>
+  </g>
+  <g text-anchor="middle" font-family="Times New Roman,Tinos,Liberation Serif,serif" fill="#191919">
+    <text x="360" y="22" font-size="17" font-weight="bold">Chuyển đổi số, AI và mạng xã hội</text>
+    <text x="360" y="39" font-size="14.5">Tâm lý, nhận thức, hành vi, tư duy độc lập và sức khỏe tinh thần</text>
+    <g font-size="16" font-weight="bold">
+      <text x="121" y="87">Kiểm chứng và</text><text x="121" y="105">tư duy độc lập</text>
+      <text x="360" y="87">Tự điều chỉnh và</text><text x="360" y="105">hành vi số</text>
+      <text x="599" y="87">Điều chỉnh cảm xúc và</text><text x="599" y="105">sức khỏe tinh thần</text>
+    </g>
+    <g stroke="#1F2DAB" stroke-width="0.9"><path d="M24 112 H218 M263 112 H457 M502 112 H696"/></g>
+    <g font-size="14.5">
+      <text x="121" y="129">Tự phán đoán, kiểm chứng</text><text x="121" y="145">Giải thích, vận dụng</text><text x="121" y="160">không có AI</text>
+      <text x="360" y="129">Lập mục tiêu, dừng lại</text><text x="360" y="145">Xác minh, bảo mật</text><text x="360" y="160">Ứng xử an toàn</text>
+      <text x="599" y="129">Nhận diện áp lực</text><text x="599" y="145">Điều chỉnh cảm xúc</text><text x="599" y="160">Tìm hỗ trợ phù hợp</text>
+    </g>
+    <text x="360" y="202" font-size="16" font-weight="bold">Phối hợp triển khai</text>
+    <text x="360" y="219" font-size="14.5">Nhà trường – Gia đình – Đoàn, Hội – Đơn vị chuyên môn</text>
+    <text x="360" y="254" font-size="16" font-weight="bold">Quy trình thực hiện tại An Giang</text>
+    <text x="360" y="273" font-size="14.5">Khảo sát nhu cầu → Thí điểm → Đánh giá → Điều chỉnh</text>
+    <text x="360" y="317" font-size="17" font-weight="bold">Phát triển năng lực tự chủ và bảo vệ sức khỏe tinh thần</text>
+    <text x="360" y="337" font-size="15">Sử dụng công nghệ an toàn, nhân văn và có trách nhiệm</text>
+  </g>
 </svg>
